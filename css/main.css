@@ -35,7 +35,8 @@ footer{background-color: black; color:white; padding: 30px; text-align: center;}
 
 th{background-color: black; color:white}
 
-
+p{margin-bottom: 50px;}
+h2{margin-bottom: 50px; color:red}
 
 /* Flex Box Starter */
 /* REMEMBER 1: This is just to initiate flex display, you still need to assign rule to its children */
